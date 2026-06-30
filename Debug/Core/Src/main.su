@@ -1,0 +1,10 @@
+../Core/Src/main.c:91:6:HAL_ADC_ConvCpltCallback	16	static
+../Core/Src/main.c:101:7:get_temperature	40	static
+../Core/Src/main.c:118:6:show_temp	64	static
+../Core/Src/main.c:132:5:main	32	static
+../Core/Src/main.c:261:6:SystemClock_Config	88	static
+../Core/Src/main.c:307:13:MX_ADC1_Init	24	static
+../Core/Src/main.c:359:13:MX_I2C1_Init	8	static
+../Core/Src/main.c:393:13:MX_SPI2_Init	8	static
+../Core/Src/main.c:431:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:477:6:Error_Handler	4	static,ignoring_inline_asm
